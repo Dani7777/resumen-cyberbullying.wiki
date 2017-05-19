@@ -1,0 +1,1 @@
+Nos ha tocado traducir de la página 24 a la 29
